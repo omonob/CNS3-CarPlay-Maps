@@ -1,0 +1,585 @@
+{
+  "aarch64_linux_so_emulated": true,
+  "aarch64_objects_emulated": true,
+  "compiler": "9.4.0",
+  "cross_compiler": "9.4.0",
+  "ffmpeg": "ffmpeg version N-112507-ga4877f1ec1-20231024",
+  "head_unit_connected": false,
+  "installed": false,
+  "phone_negotiation": false,
+  "qemu": "qemu-aarch64 version 4.2.1 (Debian 1:4.2-3ubuntu6.30)",
+  "sanitized_regression_cases": {
+    "coordinator": 41,
+    "queue": 25,
+    "video": 27
+  },
+  "scope": "R76 test host + synthetic queue and native ownership callbacks",
+  "source_sha256": {
+    "maps/include/cns3_avb_queue.h": "ab5d741964ee541e16e667872bd2193b99e8cbebb55337566beff4a92b5698e4",
+    "maps/include/cns3_maps.h": "c958aa33ccde218f89adc7039f91eece89c7f00d76798966c4cbe84e3712ea1d",
+    "maps/include/cns3_maps_ring.h": "125c3e6c19d8550d6022b54f34bc73f0eeb2afd664af383c1e1180f37dd8cd5c",
+    "maps/include/cns3_output_session.h": "b7b951a238e3c0afe419f254be89e537f31c9cd57f2ae2095a85c34b358e0804",
+    "maps/profiles.py": "491f2c7e7dcc7050341cc3d45e080093cc1989c9dc20bd4cd5b2a4190820e325",
+    "maps/profiles/0436.sha256": "29503690cdde047af4181bda52b91bfd6ac00324073e622576a1b07d43767c77",
+    "maps/profiles/0916.sha256": "05af297e876745c015e2095da73a552f1c3a8c9e01b94774108afdf24a811cdb",
+    "maps/profiles/0919.sha256": "452afb21615edad875da9c6c50197bf939c03b4cf99a7e6967245b13e536dcac",
+    "maps/profiles/index.json": "2448be8407f52c5eab1ffc3a0f59132ecbe5b1206e097d9c325710a8fac2a494",
+    "maps/run.py": "186a09d9961688ed8783cb6226bcfa06ad5bce9dd7d5c6cc42bd7ce7ee775d88",
+    "maps/src/cns3_avb_queue.c": "9989d8f82b5b5606ad613b55aa400f67e27b8ed8bd5c94946891c0c1bafb8a17",
+    "maps/src/cns3_output_session.c": "a7678afa01e00a633880964bf4177db17a8fa1e04887e778fd789bd037bc64f6",
+    "maps/src/exports.map": "3f20987a4420cd34afd76592ce0152e58208c5b7883b9e7d73b1472d4afa046c",
+    "maps/src/maps.c": "647215c03b1b4005f13da27b94698c133426903aa209e3d8528219524e5ac73d",
+    "maps/src/mux.c": "009531dfbef9d970c9fb4b5b470694220e08178fa366211c9aac5483ee677e4c",
+    "maps/src/video.c": "5c7edcba05e40fa42b700b902e81e9258644416399d8f4154ec602ef6e91493d",
+    "maps/src/video.h": "d990b13de77a51860899c10a565aee0ead4d3e7eed5f848e1f45815327ec6c88",
+    "maps/tests/arm_check.py": "96591997c1678634832b89046235884ddb2ea0148b538fdbbf296d9076f884ad",
+    "maps/tests/arm_replay.c": "0fe9a92a812b726f36e9256768b9950739b801aafd8cd474cff4a30c4e197cfc",
+    "maps/tests/arm_test.ld": "31b585ea9708c724795ded8b5886de2f9c4074cac2252e7a1cf58299fc39f923",
+    "maps/tests/bench.h": "9ddda1a33f72c880a721c28bf82e8e58d49e769d08d0f6149ff1c63554c6a644",
+    "maps/tests/fake_queue.h": "b387690167da9041b29f9c25538d22bc23bd7109b7f38f57513791ddf300070e",
+    "maps/tests/media.py": "183d105f0399fb4296aeba3904cbb98498d7e1f1046350008ba4f5d568b198ae",
+    "maps/tests/test_maps.c": "e76a67ca3dcf313736c2ba4d53a9fb751b6fe7543756d0ae3d46631e9430dd2d",
+    "maps/tests/test_output_session.c": "f5f27e030550433c4943255aaa08a25453bcbca2a72f00373d8d6f6e7b24049c",
+    "maps/tests/test_queue.c": "64f9bb3b1aaec52bb56c15a9b9b2a7c2313171cb83de27726e7f89ba129bc1e2",
+    "maps/tests/test_video.c": "80bb20386eb084ba41c30148de3d0fe0e540a33ac86e22a0dd435d2c61b90242",
+    "source/altscreen_frame_protocol.h": "8d24cb828925cb4d2c785196afd40c5f08ba2e2f8eead6e167374d94b4e067c2",
+    "tests/fixture.h264": "8b6c734a566664da576f430afe40af01ca956800f26b87c2d91daca4a3d21b23"
+  },
+  "status": "PASS",
+  "stock_files_executed": false,
+  "stock_identities": {
+    "matched": {
+      "0436": {
+        "component_matches": {
+          "0436": 9,
+          "0916": 0,
+          "0919": 0
+        },
+        "components_sha256": "29503690cdde047af4181bda52b91bfd6ac00324073e622576a1b07d43767c77",
+        "external": "0436",
+        "main_mnf_match": true,
+        "mu": "0463",
+        "package": "463.0.1",
+        "release": "CNS3_CN_VWMQB_P4630J"
+      },
+      "0916": {
+        "component_matches": {
+          "0436": 0,
+          "0916": 9,
+          "0919": 6
+        },
+        "components_sha256": "05af297e876745c015e2095da73a552f1c3a8c9e01b94774108afdf24a811cdb",
+        "external": "0916",
+        "main_mnf_match": true,
+        "mu": "0916",
+        "package": "916.0.3",
+        "release": "CNS3_CN_VWMQB_P9160J"
+      },
+      "0919": {
+        "component_matches": {
+          "0436": 0,
+          "0916": 6,
+          "0919": 9
+        },
+        "components_sha256": "452afb21615edad875da9c6c50197bf939c03b4cf99a7e6967245b13e536dcac",
+        "external": "0919",
+        "main_mnf_match": true,
+        "mu": "0919",
+        "package": "919.0.2",
+        "release": "CNS3_CN_VWMQB_P9190J"
+      }
+    },
+    "rejected_other_manifests": 6,
+    "rejected_other_roots": 6
+  },
+  "target_linux_so_loaded": false,
+  "targets": {
+    "0436": {
+      "aarch64": {
+        "glibc": [
+          "GLIBC_2.17"
+        ],
+        "needed": [
+          "ld-linux-aarch64.so.1",
+          "libc.so.6"
+        ],
+        "sha256": "8720c627f976a1faf573748540331a50ea7f5954ff254b1db8b0c4abb660f0d1",
+        "size": 30632,
+        "soname": "libcns3-maps-0436.so"
+      },
+      "aarch64_objects_ts_sha256": {
+        "fixture": "076f405d91e74bc27bcad8cb6e0cec3a5323b59fd2835fc373040c58a767ce0e",
+        "numbered": "7e9b19a4168ede351c706e3d8949ac5fe1c96f85bfb11bb4aba9585a1f8262b5",
+        "recovery": "8d75cbd35746c34fbe4521f5de12281a64fbb4d6ac1447dd7697f974354889a6",
+        "timed_recovery": "25619e00e294dfd253db08076e18945587108ff563013367280912a217d398e8"
+      },
+      "qemu_linux": {
+        "host_statistics_match": true,
+        "loader_selection_checked": true,
+        "rejected_profiles": [
+          "0916",
+          "0919"
+        ],
+        "so_sha256": "8720c627f976a1faf573748540331a50ea7f5954ff254b1db8b0c4abb660f0d1",
+        "ts_sha256": {
+          "fixture": "076f405d91e74bc27bcad8cb6e0cec3a5323b59fd2835fc373040c58a767ce0e",
+          "numbered": "7e9b19a4168ede351c706e3d8949ac5fe1c96f85bfb11bb4aba9585a1f8262b5",
+          "recovery": "8d75cbd35746c34fbe4521f5de12281a64fbb4d6ac1447dd7697f974354889a6",
+          "timed_recovery": "25619e00e294dfd253db08076e18945587108ff563013367280912a217d398e8"
+        }
+      },
+      "rejected_profiles": [
+        "0916",
+        "0919"
+      ],
+      "replay": {
+        "fixture": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "9164dde9d71d2b04ed02ee409d7a8fc1527b11f41498f6036b2142fa6ebd5677",
+          "frames": 60,
+          "identical_decoded_frames": 60,
+          "idr_requests": 0,
+          "keyframes": 3,
+          "map_present": 1,
+          "mock_restores": 1,
+          "polls": 0,
+          "queued": 2692,
+          "returned": 2692,
+          "skipped": 0,
+          "source_gap": 0,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 3036576,
+            "discontinuities": [],
+            "group_bytes": 1128,
+            "pcr": 54,
+            "psi_crc": 108,
+            "pts": 60,
+            "pts_step": 3000,
+            "resume_pts": null,
+            "sha256": "076f405d91e74bc27bcad8cb6e0cec3a5323b59fd2835fc373040c58a767ce0e"
+          },
+          "version": "0436"
+        },
+        "numbered": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "bc1b30d006a07498f31fdb27132381cb2c84eaacc2e7e73adf3e68b500d3b581",
+          "frames": 90,
+          "identical_decoded_frames": 90,
+          "idr_requests": 0,
+          "keyframes": 3,
+          "map_present": 1,
+          "mock_restores": 1,
+          "polls": 0,
+          "queued": 4041,
+          "returned": 4041,
+          "skipped": 0,
+          "source_gap": 0,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 4558248,
+            "discontinuities": [],
+            "group_bytes": 1128,
+            "pcr": 81,
+            "psi_crc": 162,
+            "pts": 90,
+            "pts_step": 3000,
+            "resume_pts": null,
+            "sha256": "7e9b19a4168ede351c706e3d8949ac5fe1c96f85bfb11bb4aba9585a1f8262b5"
+          },
+          "version": "0436"
+        },
+        "recovery": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "47e099f56175e6e45f00f308c718fc5b124f9eac36cd15cd5245e18e34bd950e",
+          "frames": 73,
+          "identical_decoded_frames": 73,
+          "idr_requests": 1,
+          "keyframes": 3,
+          "map_present": 1,
+          "mock_restores": 1,
+          "polls": 0,
+          "queued": 3270,
+          "returned": 3270,
+          "skipped": 16,
+          "source_gap": 1,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 3688560,
+            "discontinuities": [
+              14
+            ],
+            "group_bytes": 1128,
+            "pcr": 66,
+            "psi_crc": 132,
+            "pts": 73,
+            "pts_step": 3000,
+            "resume_pts": 93000,
+            "sha256": "8d75cbd35746c34fbe4521f5de12281a64fbb4d6ac1447dd7697f974354889a6"
+          },
+          "version": "0436"
+        },
+        "timed_recovery": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "47e099f56175e6e45f00f308c718fc5b124f9eac36cd15cd5245e18e34bd950e",
+          "frames": 73,
+          "identical_decoded_frames": 73,
+          "idr_requests": 1,
+          "keyframes": 3,
+          "map_present": 0,
+          "mock_restores": 1,
+          "polls": 89,
+          "queued": 4042,
+          "returned": 4042,
+          "skipped": 16,
+          "source_gap": 1,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 4559376,
+            "discontinuities": [
+              14
+            ],
+            "group_bytes": 1128,
+            "pcr": 81,
+            "psi_crc": 162,
+            "pts": 73,
+            "pts_step": 3000,
+            "resume_pts": 144019,
+            "sha256": "25619e00e294dfd253db08076e18945587108ff563013367280912a217d398e8"
+          },
+          "version": "0436"
+        }
+      },
+      "sanitizer_matches_host": true
+    },
+    "0916": {
+      "aarch64": {
+        "glibc": [
+          "GLIBC_2.17"
+        ],
+        "needed": [
+          "ld-linux-aarch64.so.1",
+          "libc.so.6"
+        ],
+        "sha256": "596acd6e995601f8b5234c96326bc9dd1da0b4c84769b60fb2726cd0b21d9d1d",
+        "size": 30632,
+        "soname": "libcns3-maps-0916.so"
+      },
+      "aarch64_objects_ts_sha256": {
+        "fixture": "076f405d91e74bc27bcad8cb6e0cec3a5323b59fd2835fc373040c58a767ce0e",
+        "numbered": "7e9b19a4168ede351c706e3d8949ac5fe1c96f85bfb11bb4aba9585a1f8262b5",
+        "recovery": "8d75cbd35746c34fbe4521f5de12281a64fbb4d6ac1447dd7697f974354889a6",
+        "timed_recovery": "25619e00e294dfd253db08076e18945587108ff563013367280912a217d398e8"
+      },
+      "qemu_linux": {
+        "host_statistics_match": true,
+        "loader_selection_checked": true,
+        "rejected_profiles": [
+          "0436",
+          "0919"
+        ],
+        "so_sha256": "596acd6e995601f8b5234c96326bc9dd1da0b4c84769b60fb2726cd0b21d9d1d",
+        "ts_sha256": {
+          "fixture": "076f405d91e74bc27bcad8cb6e0cec3a5323b59fd2835fc373040c58a767ce0e",
+          "numbered": "7e9b19a4168ede351c706e3d8949ac5fe1c96f85bfb11bb4aba9585a1f8262b5",
+          "recovery": "8d75cbd35746c34fbe4521f5de12281a64fbb4d6ac1447dd7697f974354889a6",
+          "timed_recovery": "25619e00e294dfd253db08076e18945587108ff563013367280912a217d398e8"
+        }
+      },
+      "rejected_profiles": [
+        "0436",
+        "0919"
+      ],
+      "replay": {
+        "fixture": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "9164dde9d71d2b04ed02ee409d7a8fc1527b11f41498f6036b2142fa6ebd5677",
+          "frames": 60,
+          "identical_decoded_frames": 60,
+          "idr_requests": 0,
+          "keyframes": 3,
+          "map_present": 1,
+          "mock_restores": 1,
+          "polls": 0,
+          "queued": 2692,
+          "returned": 2692,
+          "skipped": 0,
+          "source_gap": 0,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 3036576,
+            "discontinuities": [],
+            "group_bytes": 1128,
+            "pcr": 54,
+            "psi_crc": 108,
+            "pts": 60,
+            "pts_step": 3000,
+            "resume_pts": null,
+            "sha256": "076f405d91e74bc27bcad8cb6e0cec3a5323b59fd2835fc373040c58a767ce0e"
+          },
+          "version": "0916"
+        },
+        "numbered": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "bc1b30d006a07498f31fdb27132381cb2c84eaacc2e7e73adf3e68b500d3b581",
+          "frames": 90,
+          "identical_decoded_frames": 90,
+          "idr_requests": 0,
+          "keyframes": 3,
+          "map_present": 1,
+          "mock_restores": 1,
+          "polls": 0,
+          "queued": 4041,
+          "returned": 4041,
+          "skipped": 0,
+          "source_gap": 0,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 4558248,
+            "discontinuities": [],
+            "group_bytes": 1128,
+            "pcr": 81,
+            "psi_crc": 162,
+            "pts": 90,
+            "pts_step": 3000,
+            "resume_pts": null,
+            "sha256": "7e9b19a4168ede351c706e3d8949ac5fe1c96f85bfb11bb4aba9585a1f8262b5"
+          },
+          "version": "0916"
+        },
+        "recovery": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "47e099f56175e6e45f00f308c718fc5b124f9eac36cd15cd5245e18e34bd950e",
+          "frames": 73,
+          "identical_decoded_frames": 73,
+          "idr_requests": 1,
+          "keyframes": 3,
+          "map_present": 1,
+          "mock_restores": 1,
+          "polls": 0,
+          "queued": 3270,
+          "returned": 3270,
+          "skipped": 16,
+          "source_gap": 1,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 3688560,
+            "discontinuities": [
+              14
+            ],
+            "group_bytes": 1128,
+            "pcr": 66,
+            "psi_crc": 132,
+            "pts": 73,
+            "pts_step": 3000,
+            "resume_pts": 93000,
+            "sha256": "8d75cbd35746c34fbe4521f5de12281a64fbb4d6ac1447dd7697f974354889a6"
+          },
+          "version": "0916"
+        },
+        "timed_recovery": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "47e099f56175e6e45f00f308c718fc5b124f9eac36cd15cd5245e18e34bd950e",
+          "frames": 73,
+          "identical_decoded_frames": 73,
+          "idr_requests": 1,
+          "keyframes": 3,
+          "map_present": 0,
+          "mock_restores": 1,
+          "polls": 89,
+          "queued": 4042,
+          "returned": 4042,
+          "skipped": 16,
+          "source_gap": 1,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 4559376,
+            "discontinuities": [
+              14
+            ],
+            "group_bytes": 1128,
+            "pcr": 81,
+            "psi_crc": 162,
+            "pts": 73,
+            "pts_step": 3000,
+            "resume_pts": 144019,
+            "sha256": "25619e00e294dfd253db08076e18945587108ff563013367280912a217d398e8"
+          },
+          "version": "0916"
+        }
+      },
+      "sanitizer_matches_host": true
+    },
+    "0919": {
+      "aarch64": {
+        "glibc": [
+          "GLIBC_2.17"
+        ],
+        "needed": [
+          "ld-linux-aarch64.so.1",
+          "libc.so.6"
+        ],
+        "sha256": "026a0da48af7e217e430f96d9b26130f9aaf705b7294b35bb6d723b0f64f2234",
+        "size": 30632,
+        "soname": "libcns3-maps-0919.so"
+      },
+      "aarch64_objects_ts_sha256": {
+        "fixture": "076f405d91e74bc27bcad8cb6e0cec3a5323b59fd2835fc373040c58a767ce0e",
+        "numbered": "7e9b19a4168ede351c706e3d8949ac5fe1c96f85bfb11bb4aba9585a1f8262b5",
+        "recovery": "8d75cbd35746c34fbe4521f5de12281a64fbb4d6ac1447dd7697f974354889a6",
+        "timed_recovery": "25619e00e294dfd253db08076e18945587108ff563013367280912a217d398e8"
+      },
+      "qemu_linux": {
+        "host_statistics_match": true,
+        "loader_selection_checked": true,
+        "rejected_profiles": [
+          "0436",
+          "0916"
+        ],
+        "so_sha256": "026a0da48af7e217e430f96d9b26130f9aaf705b7294b35bb6d723b0f64f2234",
+        "ts_sha256": {
+          "fixture": "076f405d91e74bc27bcad8cb6e0cec3a5323b59fd2835fc373040c58a767ce0e",
+          "numbered": "7e9b19a4168ede351c706e3d8949ac5fe1c96f85bfb11bb4aba9585a1f8262b5",
+          "recovery": "8d75cbd35746c34fbe4521f5de12281a64fbb4d6ac1447dd7697f974354889a6",
+          "timed_recovery": "25619e00e294dfd253db08076e18945587108ff563013367280912a217d398e8"
+        }
+      },
+      "rejected_profiles": [
+        "0436",
+        "0916"
+      ],
+      "replay": {
+        "fixture": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "9164dde9d71d2b04ed02ee409d7a8fc1527b11f41498f6036b2142fa6ebd5677",
+          "frames": 60,
+          "identical_decoded_frames": 60,
+          "idr_requests": 0,
+          "keyframes": 3,
+          "map_present": 1,
+          "mock_restores": 1,
+          "polls": 0,
+          "queued": 2692,
+          "returned": 2692,
+          "skipped": 0,
+          "source_gap": 0,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 3036576,
+            "discontinuities": [],
+            "group_bytes": 1128,
+            "pcr": 54,
+            "psi_crc": 108,
+            "pts": 60,
+            "pts_step": 3000,
+            "resume_pts": null,
+            "sha256": "076f405d91e74bc27bcad8cb6e0cec3a5323b59fd2835fc373040c58a767ce0e"
+          },
+          "version": "0919"
+        },
+        "numbered": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "bc1b30d006a07498f31fdb27132381cb2c84eaacc2e7e73adf3e68b500d3b581",
+          "frames": 90,
+          "identical_decoded_frames": 90,
+          "idr_requests": 0,
+          "keyframes": 3,
+          "map_present": 1,
+          "mock_restores": 1,
+          "polls": 0,
+          "queued": 4041,
+          "returned": 4041,
+          "skipped": 0,
+          "source_gap": 0,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 4558248,
+            "discontinuities": [],
+            "group_bytes": 1128,
+            "pcr": 81,
+            "psi_crc": 162,
+            "pts": 90,
+            "pts_step": 3000,
+            "resume_pts": null,
+            "sha256": "7e9b19a4168ede351c706e3d8949ac5fe1c96f85bfb11bb4aba9585a1f8262b5"
+          },
+          "version": "0919"
+        },
+        "recovery": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "47e099f56175e6e45f00f308c718fc5b124f9eac36cd15cd5245e18e34bd950e",
+          "frames": 73,
+          "identical_decoded_frames": 73,
+          "idr_requests": 1,
+          "keyframes": 3,
+          "map_present": 1,
+          "mock_restores": 1,
+          "polls": 0,
+          "queued": 3270,
+          "returned": 3270,
+          "skipped": 16,
+          "source_gap": 1,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 3688560,
+            "discontinuities": [
+              14
+            ],
+            "group_bytes": 1128,
+            "pcr": 66,
+            "psi_crc": 132,
+            "pts": 73,
+            "pts_step": 3000,
+            "resume_pts": 93000,
+            "sha256": "8d75cbd35746c34fbe4521f5de12281a64fbb4d6ac1447dd7697f974354889a6"
+          },
+          "version": "0919"
+        },
+        "timed_recovery": {
+          "cases": 44,
+          "decoded_pixel_sequence_sha256": "47e099f56175e6e45f00f308c718fc5b124f9eac36cd15cd5245e18e34bd950e",
+          "frames": 73,
+          "identical_decoded_frames": 73,
+          "idr_requests": 1,
+          "keyframes": 3,
+          "map_present": 0,
+          "mock_restores": 1,
+          "polls": 89,
+          "queued": 4042,
+          "returned": 4042,
+          "skipped": 16,
+          "source_gap": 1,
+          "stream_off": 1,
+          "stream_on": 1,
+          "transport": {
+            "bytes": 4559376,
+            "discontinuities": [
+              14
+            ],
+            "group_bytes": 1128,
+            "pcr": 81,
+            "psi_crc": 162,
+            "pts": 73,
+            "pts_step": 3000,
+            "resume_pts": 144019,
+            "sha256": "25619e00e294dfd253db08076e18945587108ff563013367280912a217d398e8"
+          },
+          "version": "0919"
+        }
+      },
+      "sanitizer_matches_host": true
+    }
+  },
+  "visible_cluster_validated": false
+}

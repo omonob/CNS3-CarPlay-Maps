@@ -1,0 +1,15 @@
+CNS3_MAPS_R76 {
+    global:
+        maps_build_identity;
+        maps_display_request;
+        maps_create;
+        maps_arm;
+        maps_check_config;
+        maps_push;
+        maps_poll;
+        maps_teardown;
+        maps_recover;
+        maps_read_status;
+        maps_destroy;
+    local: *;
+};

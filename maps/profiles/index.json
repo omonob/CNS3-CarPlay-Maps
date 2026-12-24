@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "cluster": "320",
+  "panel": [1024, 384],
+  "navigation": [1010, 376],
+  "stream_type": 111,
+  "fps_limit": 30,
+  "ts_per_group": 6,
+  "targets": {
+    "0436": {
+      "mu": "0463",
+      "release": "CNS3_CN_VWMQB_P4630J",
+      "package": "463.0.1",
+      "main_mnf_sha256": "a2530f01f3919b4127886a00d9f6c821da1fea534066f6e6d82e00fe91e80e27",
+      "components_sha256": "29503690cdde047af4181bda52b91bfd6ac00324073e622576a1b07d43767c77"
+    },
+    "0916": {
+      "mu": "0916",
+      "release": "CNS3_CN_VWMQB_P9160J",
+      "package": "916.0.3",
+      "main_mnf_sha256": "325c3847e9df8a96cb6a4fd0ee3d09e57337da796876dae9f4bc6a737a07de14",
+      "components_sha256": "05af297e876745c015e2095da73a552f1c3a8c9e01b94774108afdf24a811cdb"
+    },
+    "0919": {
+      "mu": "0919",
+      "release": "CNS3_CN_VWMQB_P9190J",
+      "package": "919.0.2",
+      "main_mnf_sha256": "7db1b9c2684d12dd60653751589a71c68f22d5227c630f382cc59f602d0d419c",
+      "components_sha256": "452afb21615edad875da9c6c50197bf939c03b4cf99a7e6967245b13e536dcac"
+    }
+  }
+}

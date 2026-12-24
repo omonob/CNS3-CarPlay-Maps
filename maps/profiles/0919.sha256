@@ -1,0 +1,9 @@
+e15232b48793a9d09532ce078b8a9ea045d497c1792bedfb830921e386d30a4b  usr/bin/tsd.sal.app
+f31b4a884db8f99a79aabe88ac48791df22104a1c087d508042927a2e2c85591  usr/bin/tsd.system.displaymanager.mib3
+a041f07c66c7d0499c739b007564cdbceb1a138a6fee6e8d7aaba3eee4ce38fd  usr/lib/libtsd.system.displaymanager.so
+9e1cb7bb866193489549f4e7e4169fd89c1733ff58fd9f51c9e8990d77f38e05  usr/lib/libext.apple.carplay.airplay.so
+20d2e24f2b194d3363d083ba0dde1da71bd7237cdd3bc8d92f9cfcf62e6ae10c  usr/lib/libext.apple.carplay.coreutils.so
+9fb91b6a76e2630e08f82a9a79cdb85512d5a38c6f099fd0d5d99cb5d69bdece  usr/lib/libext.apple.carplay.support.so
+7e97e40fe82830a6edbbd1612bd73d365e36e553e0a9936a68b06748e93268f0  usr/lib/libext.apple.carplay.screenstream.so
+165940938387cc3d7f4dccf351874860207d42fa138651e3222e257303374168  usr/lib/libext.apple.carplay.audiostream.so
+88594ce57c22b8d80490bde64f069be35ca1e60a56c0dd40ca7f05bc49f4795d  usr/lib/libext.apple.carplay.audioconverter.so
