@@ -1,0 +1,119 @@
+{
+  "BouncyCastle.Cryptography": {
+    "deps": {},
+    "lib": "lib/net461/BouncyCastle.Cryptography.dll",
+    "libsha": "4f96977e9c67334742c683410b3a361258219f0d3084a5e0bc10fba96cf23a0d",
+    "sha256": "f091ffccab4d03993e660bace277659a79dee0972f54d7f1f4bd46d680966241",
+    "version": "2.7.0"
+  },
+  "Microsoft.Bcl.AsyncInterfaces": {
+    "deps": {
+      "System.Threading.Tasks.Extensions": "4.5.4"
+    },
+    "lib": "lib/net462/Microsoft.Bcl.AsyncInterfaces.dll",
+    "libsha": "80678203bd0203a6594f4e330b22543c0de5059382bb1c9334b7868b8f31b1bc",
+    "sha256": "f5a5a68b03092ab2abf68843d4a4aea25dfbcbe8dd0f13c625cb779b6fc1927c",
+    "version": "8.0.0"
+  },
+  "Microsoft.Bcl.Cryptography": {
+    "deps": {
+      "System.Formats.Asn1": "10.0.15",
+      "System.Memory": "4.6.3",
+      "System.Runtime.CompilerServices.Unsafe": "6.1.2"
+    },
+    "lib": "lib/net462/Microsoft.Bcl.Cryptography.dll",
+    "libsha": "a11f8b5fcd8664156594c216a6d60852e06a17f9627edb74e3c7e1f9f00c7327",
+    "sha256": "16fba39f21cc28dfc80c4b5ee4c3c688aabaaf97ed26d9b7d28bd75e4110064d",
+    "version": "10.0.15"
+  },
+  "Microsoft.Extensions.DependencyInjection.Abstractions": {
+    "deps": {
+      "Microsoft.Bcl.AsyncInterfaces": "8.0.0",
+      "System.Threading.Tasks.Extensions": "4.5.4"
+    },
+    "lib": "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "libsha": "19edd4f5e69a4589dc314909b5854a22f89c4b9ab040591771397b2cb1a17ba6",
+    "sha256": "51f2df1100245f10da54f0bb7e813f277155117777d4fbbab902214e27372606",
+    "version": "8.0.2"
+  },
+  "Microsoft.Extensions.Logging.Abstractions": {
+    "deps": {
+      "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
+      "System.Buffers": "4.5.1",
+      "System.Memory": "4.5.5"
+    },
+    "lib": "lib/net462/Microsoft.Extensions.Logging.Abstractions.dll",
+    "libsha": "b4e0e778afdc76403792390b056f68de0ced742d16c5b0347d9cca6930f4761b",
+    "sha256": "e4c498d5a13051b4577a148f1d8c3470167215c507e2392069b75dc61322bb74",
+    "version": "8.0.3"
+  },
+  "SSH.NET": {
+    "deps": {
+      "BouncyCastle.Cryptography": "2.7.0",
+      "Microsoft.Bcl.Cryptography": "10.0.15",
+      "Microsoft.Extensions.Logging.Abstractions": "8.0.3"
+    },
+    "lib": "lib/net462/Renci.SshNet.dll",
+    "libsha": "13d4d463f37e2976c932a2c83e8d6a473e21ec6cfc6da07fdd3d088e8d8cc5ac",
+    "sha256": "c933c4e0163cd7d78960796fcf27b5908cf2feb05fd95ccfd9d3cc37334a5b2b",
+    "version": "2026.0.1"
+  },
+  "System.Buffers": {
+    "deps": {},
+    "lib": "lib/net462/System.Buffers.dll",
+    "libsha": "2d78d770c9cb997199154ae8c018b9f1d1efbc86729f7264dde6dbad2a12cac3",
+    "sha256": "b00451e91d016fbec091ad1e361f3a7015e1d91d4047f7e48a74455b2a673d79",
+    "version": "4.6.1"
+  },
+  "System.Formats.Asn1": {
+    "deps": {
+      "System.Memory": "4.6.3",
+      "System.ValueTuple": "4.6.2"
+    },
+    "lib": "lib/net462/System.Formats.Asn1.dll",
+    "libsha": "379526b7f6d3d84dd75e9838847991231e9cae8bc510ba1fea906de9e8f9674c",
+    "sha256": "abc8ae7f7153619c737ac614e52c3a90354c77a91248f6d5479a1db7622fe9be",
+    "version": "10.0.15"
+  },
+  "System.Memory": {
+    "deps": {
+      "System.Buffers": "4.6.1",
+      "System.Numerics.Vectors": "4.6.1",
+      "System.Runtime.CompilerServices.Unsafe": "6.1.2"
+    },
+    "lib": "lib/net462/System.Memory.dll",
+    "libsha": "d5e8e4866f9cfa66f7765660f84b210198893e55335487afe5ebda342c0e913d",
+    "sha256": "26078aeb758c9ae985e8bf851f973026061da6a5eb4837204d0c2d2204c72955",
+    "version": "4.6.3"
+  },
+  "System.Numerics.Vectors": {
+    "deps": {},
+    "lib": "lib/net462/System.Numerics.Vectors.dll",
+    "libsha": "20c2fa81b8c70d651099d762954f285fd4f942e63b2d7217c145dab8d4b2f4c9",
+    "sha256": "2bc500a86dcb02f2032d6d877f9e2d6e9e4a79080e57239b4198679d4031f2c7",
+    "version": "4.6.1"
+  },
+  "System.Runtime.CompilerServices.Unsafe": {
+    "deps": {},
+    "lib": "lib/net462/System.Runtime.CompilerServices.Unsafe.dll",
+    "libsha": "08cbd7278b66f1e68425a82d4b97181a4130d93e3dd91831407aba7212ccdacf",
+    "sha256": "5f6a7f53af3465f92beb6da873ebe0e496206c313313b98badee4355a6b25937",
+    "version": "6.1.2"
+  },
+  "System.Threading.Tasks.Extensions": {
+    "deps": {
+      "System.Runtime.CompilerServices.Unsafe": "4.5.3"
+    },
+    "lib": "lib/net461/System.Threading.Tasks.Extensions.dll",
+    "libsha": "4f81ffd0dc7204db75afc35ea4291769b07c440592f28894260eea76626a23c6",
+    "sha256": "a304a963cc0796c5179f9c6b7d8022bbce3b2fa7c029eb6196f631f7b462d678",
+    "version": "4.5.4"
+  },
+  "System.ValueTuple": {
+    "deps": {},
+    "lib": "lib/net47/System.ValueTuple.dll",
+    "libsha": "7cd7ac314a72774b5e2255fd798f876926c63e19f9b8304cae25df012beabbcb",
+    "sha256": "76fd0e366a2b90655fd15d557b0b79504197748358cb578fe3193f6d97bdd9aa",
+    "version": "4.6.2"
+  }
+}

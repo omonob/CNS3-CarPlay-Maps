@@ -1,0 +1,499 @@
+{
+  "version": "R76",
+  "role": "Windows network client; project-defined install-v1 host required",
+  "environment": "Windows, .NET Framework 4.8, SSH.NET 2026.0.1, Paramiko 5.0.0 test server",
+  "real_device_connected": false,
+  "production_host_confirmed": false,
+  "physical_installation_tested": false,
+  "cluster_output_tested": false,
+  "unit_checks_by_client": {
+    "auto": 119,
+    "0436": 53,
+    "0916": 53,
+    "0919": 53
+  },
+  "render_checks": [
+    {
+      "variant": "auto",
+      "scale_percent": 100,
+      "state": "initial"
+    },
+    {
+      "variant": "auto",
+      "scale_percent": 125,
+      "state": "missing-host example"
+    },
+    {
+      "variant": "0436",
+      "scale_percent": 150,
+      "state": "initial"
+    },
+    {
+      "variant": "0916",
+      "scale_percent": 100,
+      "state": "initial"
+    },
+    {
+      "variant": "0919",
+      "scale_percent": 100,
+      "state": "initial"
+    },
+    {
+      "variant": "auto",
+      "scale_percent": 200,
+      "state": "initial"
+    }
+  ],
+  "transport": {
+    "scope": "loopback SSH/SFTP with simulated host, in-memory files, no shell",
+    "total": 47,
+    "zero_create_attempts": 31,
+    "approved_upload_attempts": 16,
+    "submissions": 12,
+    "matching_success_receipts_and_readbacks": 7,
+    "all_expectations_met": true,
+    "rows": [
+      {
+        "client": "auto",
+        "firmware": "0919",
+        "case": "missing",
+        "expected": "no-host",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0919",
+        "case": "approved",
+        "expected": "installed",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 1
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "wrong-key",
+        "expected": "fingerprint",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "auth",
+        "expected": "authentication",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "no-sftp",
+        "expected": "session",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "denied",
+        "expected": "denied",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "frozen",
+        "expected": "stale",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "absent-ready",
+        "expected": "no-host",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "missing-inbox",
+        "expected": "incomplete",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "withdraw-before",
+        "expected": "denied",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "gone",
+        "expected": "no-host",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "unsafe",
+        "expected": "path",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "redirect",
+        "expected": "path",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "replace",
+        "expected": "changed",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "wrong-mu",
+        "expected": "mismatch",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "wrong-profile",
+        "expected": "mismatch",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "mismatch",
+        "expected": "mismatch",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "permission",
+        "expected": "permission",
+        "creates": 1,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "write-fault",
+        "expected": "io",
+        "creates": 1,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "revoke",
+        "expected": "denied",
+        "creates": 1,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "damaged",
+        "expected": "readback",
+        "creates": 1,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "rejected",
+        "expected": "rejected",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "rollback",
+        "expected": "rollback",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "other-receipt",
+        "expected": "receipt",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "duplicate",
+        "expected": "installed",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 1
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "no-receipt",
+        "expected": "timeout",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "bad-active",
+        "expected": "readback",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 1
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "read-only",
+        "expected": "checked",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0436",
+        "case": "approved",
+        "expected": "installed",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 1
+      },
+      {
+        "client": "0436",
+        "firmware": "0436",
+        "case": "missing",
+        "expected": "no-host",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "0436",
+        "firmware": "0436",
+        "case": "denied",
+        "expected": "denied",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "0436",
+        "firmware": "0436",
+        "case": "approved",
+        "expected": "installed",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 1
+      },
+      {
+        "client": "0436",
+        "firmware": "0916",
+        "case": "cross",
+        "expected": "mismatch",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "0436",
+        "firmware": "0919",
+        "case": "cross",
+        "expected": "mismatch",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0916",
+        "case": "read-only",
+        "expected": "checked",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0916",
+        "case": "approved",
+        "expected": "installed",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 1
+      },
+      {
+        "client": "0916",
+        "firmware": "0916",
+        "case": "missing",
+        "expected": "no-host",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "0916",
+        "firmware": "0916",
+        "case": "denied",
+        "expected": "denied",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "0916",
+        "firmware": "0916",
+        "case": "approved",
+        "expected": "installed",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 1
+      },
+      {
+        "client": "0916",
+        "firmware": "0436",
+        "case": "cross",
+        "expected": "mismatch",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "0916",
+        "firmware": "0919",
+        "case": "cross",
+        "expected": "mismatch",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "auto",
+        "firmware": "0919",
+        "case": "read-only",
+        "expected": "checked",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "0919",
+        "firmware": "0919",
+        "case": "missing",
+        "expected": "no-host",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "0919",
+        "firmware": "0919",
+        "case": "denied",
+        "expected": "denied",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "0919",
+        "firmware": "0919",
+        "case": "approved",
+        "expected": "installed",
+        "creates": 1,
+        "submits": 1,
+        "active_reads": 1
+      },
+      {
+        "client": "0919",
+        "firmware": "0436",
+        "case": "cross",
+        "expected": "mismatch",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      },
+      {
+        "client": "0919",
+        "firmware": "0916",
+        "case": "cross",
+        "expected": "mismatch",
+        "creates": 0,
+        "submits": 0,
+        "active_reads": 0
+      }
+    ]
+  },
+  "installer_sha256": {
+    "auto": "4bf2fe471394834eb857cccf1c450dd40198208f3e56d5265a265126f00d092d",
+    "0436": "ecb3511847d3aeefc65077f40b486c39cdc4885d9ce8a895ecedac5f752fb5d5",
+    "0916": "312b18219b9a01344932c6091e8b43c6ad12aaef44f2cb8129a918e8543d1543",
+    "0919": "896d2d4eeb2350fdb296724a0bd6aeb26bd62a7b9284041991dccfe619a2e7f4"
+  },
+  "files_sha256": {
+    "CNS3-CarPlay-Maps-0436-MU0463-320-Network.zip": "776e4f6ef1a992a1701c42c4dc9afbcd60bc1d5d344e9a2a5bbd7840f431f838",
+    "CNS3-CarPlay-Maps-0916-320-Network.zip": "57ac583bdcf5c1c34692da0af66747259805eda91d923808b9138fcc63b72a22",
+    "CNS3-CarPlay-Maps-0919-320-Network.zip": "3410f78bf6c3c3a1d804bda19b53c24e98dcd892366ee8960d5735aef83772f0",
+    "CNS3-CarPlay-Maps-320-Network.zip": "ce3c9a51ed79b5b48ee41d3fd73851aba33270ff2aae63c325877d2828120a7a",
+    "SHA256SUMS-Network.txt": "fa911cc58058162fdebb74c8d563cc38e8023ffed8216f59055429530cbe5dd3"
+  },
+  "library_sha256": {
+    "0436": "8720c627f976a1faf573748540331a50ea7f5954ff254b1db8b0c4abb660f0d1",
+    "0916": "596acd6e995601f8b5234c96326bc9dd1da0b4c84769b60fb2726cd0b21d9d1d",
+    "0919": "026a0da48af7e217e430f96d9b26130f9aaf705b7294b35bb6d723b0f64f2234"
+  }
+}
